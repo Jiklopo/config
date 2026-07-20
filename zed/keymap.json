@@ -7,5 +7,15 @@
         "\u001b\r"
       ]
     }
+  },
+  {
+    "unbind": {
+      "ctrl-{": "pane::ActivatePreviousItem"
+    }
+  },
+  {
+    "unbind": {
+      "ctrl-}": "pane::ActivateNextItem"
+    }
   }
 ]
