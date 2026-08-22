@@ -1,0 +1,88 @@
+// Shared niri keybinds.
+//
+// Included by both dms/binds.kdl and noctalia/keybinds.kdl. Only window-
+// management binds that are identical across both shells live here. Shell-
+// specific binds (launcher, clipboard, media, brightness, lock, etc.) stay
+// in each shell's own file. On a key conflict, the including file's binds
+// override these (later-defined wins), so a shell can always re-bind a key.
+//
+// Requires niri >= 25.11 (config `include` support).
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Include
+
+binds {
+    // ─── Applications ───
+    Mod+Return hotkey-overlay-title="Open Terminal: Ghostty" { spawn "ghostty"; }
+
+    // ─── Window / Column Focus ───
+    Mod+Left  { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up    { focus-window-up; }
+    Mod+Down  { focus-window-down; }
+    Mod+Home  { focus-column-first; }
+    Mod+End   { focus-column-last; }
+
+    // ─── Window / Column Movement ───
+    Mod+Shift+Left  { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+    Mod+Shift+Up    { move-window-up; }
+    Mod+Shift+Down  { move-window-down; }
+    Mod+Ctrl+Home   { move-column-to-first; }
+    Mod+Ctrl+End    { move-column-to-last; }
+
+    // ─── Workspaces ───
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+    Mod+6 { focus-workspace 6; }
+    Mod+7 { focus-workspace 7; }
+    Mod+8 { focus-workspace 8; }
+    Mod+9 { focus-workspace 9; }
+    Mod+Shift+1 { move-column-to-workspace 1; }
+    Mod+Shift+2 { move-column-to-workspace 2; }
+    Mod+Shift+3 { move-column-to-workspace 3; }
+    Mod+Shift+4 { move-column-to-workspace 4; }
+    Mod+Shift+5 { move-column-to-workspace 5; }
+    Mod+Shift+6 { move-column-to-workspace 6; }
+    Mod+Shift+7 { move-column-to-workspace 7; }
+    Mod+Shift+8 { move-column-to-workspace 8; }
+    Mod+Shift+9 { move-column-to-workspace 9; }
+
+    // ─── Mouse Wheel ───
+    Mod+WheelScrollDown            cooldown-ms=150 { focus-workspace-down; }
+    Mod+WheelScrollUp             cooldown-ms=150 { focus-workspace-up; }
+    Mod+Ctrl+WheelScrollDown      cooldown-ms=150 { move-column-to-workspace-down; }
+    Mod+Ctrl+WheelScrollUp        cooldown-ms=150 { move-column-to-workspace-up; }
+    Mod+WheelScrollRight          { focus-column-right; }
+    Mod+WheelScrollLeft           { focus-column-left; }
+    Mod+Ctrl+WheelScrollRight     { move-column-right; }
+    Mod+Ctrl+WheelScrollLeft      { move-column-left; }
+    Mod+Shift+WheelScrollDown     { focus-column-right; }
+    Mod+Shift+WheelScrollUp       { focus-column-left; }
+    Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
+    Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
+
+    // ─── Layout / Sizing ───
+    Mod+C           { center-column; }
+    Mod+Ctrl+C      { center-visible-columns; }
+    Mod+Minus       { set-column-width "-10%"; }
+    Mod+Equal       { set-column-width "+10%"; }
+    Mod+Shift+Minus { set-window-height "-10%"; }
+    Mod+Shift+Equal { set-window-height "+10%"; }
+    Mod+F           { expand-column-to-available-width; }
+
+    // ─── Modes ───
+    Mod+T      { toggle-window-floating; }
+    Mod+Ctrl+F { fullscreen-window; }
+    Mod+W      { toggle-column-tabbed-display; }
+    Mod+Tab repeat=false { toggle-overview; }
+
+    // ─── Window / System ───
+    Mod+Q repeat=false { close-window; }
+    Mod+Shift+P { power-off-monitors; }
+
+    // Emergency escape: disables any active keyboard-shortcut inhibitor so
+    // this bind always works, even when a fullscreen app is grabbing keys.
+    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+}
