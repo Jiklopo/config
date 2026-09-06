@@ -1,0 +1,56 @@
+include "../niri/keybinds.kdl"
+
+binds {
+
+    // ────────────── Keybindings ──────────────
+    // https://github.com/YaLTeR/niri/wiki/Configuration:-Key-Bindings
+
+    // ─── noctalia v5 keybinds ───
+
+    Mod+Slash                       { show-hotkey-overlay; }
+
+    // ─── Applications ───
+    CTRL+Space                          hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+V                               hotkey-overlay-title="Open Cliphist" { spawn-sh "noctalia msg panel-toggle clipboard"; }
+    Mod+B                               hotkey-overlay-title="Open Browser: firefox" { spawn "firefox"; }
+    Mod+L                               hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "noctalia msg lock"; }
+    Mod+P                               hotkey-overlay-title="Session Menu: noctalia sessionMenu" { spawn-sh "noctalia msg panel-toggle session"; }
+    Mod+Comma                           hotkey-overlay-title="Settings: noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
+
+    // Please choose your own file manager.
+    Mod+E                               hotkey-overlay-title="File Manager: Nautilus" { spawn "nautilus"; }
+
+    // ─── Media Controls ───
+    XF86AudioRaiseVolume                allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
+    XF86AudioLowerVolume                allow-when-locked=true { spawn-sh "noctalia msg volume-down"; }
+    XF86AudioMute                       allow-when-locked=true { spawn-sh "noctalia msg volume-mute"; }
+    XF86AudioMicMute                    allow-when-locked=true { spawn-sh "noctalia msg mic-mute"; }
+    XF86AudioNext                       allow-when-locked=true { spawn-sh "noctalia msg media-next"; }
+    XF86AudioPrev                       allow-when-locked=true { spawn-sh "noctalia msg media-prev"; }
+    XF86AudioPlay                       allow-when-locked=true { spawn-sh "noctalia msg media-play-pause"; }
+    XF86AudioPause                      allow-when-locked=true { spawn-sh "noctalia msg media-play-pause"; }
+
+    // ─── Brightness Controls ───
+    XF86MonBrightnessUp                 allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
+    XF86MonBrightnessDown               allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
+
+    // ─── Monitors ───
+    Mod+CTRL+Left                       { focus-monitor-left; }
+    Mod+CTRL+Right                      { focus-monitor-right; }
+    Mod+CTRL+UP                         { focus-monitor-up; }
+    Mod+CTRL+Down                       { focus-monitor-down; }
+
+    Mod+Shift+CTRL+Left                 { move-column-to-monitor-left; }
+    Mod+Shift+CTRL+Right                { move-column-to-monitor-right; }
+    Mod+Shift+CTRL+UP                   { move-column-to-monitor-up; }
+    Mod+Shift+CTRL+Down                 { move-column-to-monitor-down; }
+
+    // ─── Screenshots ───
+    Mod+Shift+S                         { screenshot; }
+
+    // ─── Overview ───
+    Mod+O                               repeat=false { toggle-overview; }
+
+    // ─── Exit / Power ───
+    CTRL+ALT+Delete                     { quit; }
+}
