@@ -13,7 +13,7 @@ binds {
     CTRL+Space                          hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+V                               hotkey-overlay-title="Open Cliphist" { spawn-sh "noctalia msg panel-toggle clipboard"; }
     Mod+B                               hotkey-overlay-title="Open Browser: firefox" { spawn "firefox"; }
-    Mod+L                               hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "noctalia msg lock"; }
+    Mod+L hotkey-overlay-title="Lock Screen" { spawn-sh "noctalia msg session lock"; }
     Mod+P                               hotkey-overlay-title="Session Menu: noctalia sessionMenu" { spawn-sh "noctalia msg panel-toggle session"; }
     // Toggle wallpaper picker menu
     Mod+Y                               hotkey-overlay-title="Wallpapers: noctalia wallpapers" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
