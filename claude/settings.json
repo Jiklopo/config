@@ -109,6 +109,20 @@
     "plannotator-setup-goal": "user-invocable-only",
     "plannotator-visual-explainer": "user-invocable-only"
   },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if jq -r '.tool_input.command // empty | gsub(\"\\n\"; \" \")' | grep -Eq '\\bfind\\b.*-(delete|exec|execdir|ok|okdir)\\b'; then printf '%s' '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"find with -delete/-exec/-execdir/-ok/-okdir is blocked by policy; run the search without the flag, or ask the user to run it manually\"}}'; fi",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
   "enableArtifact": false,
   "feedbackDrafts": "off",
   "modelSettings": {
