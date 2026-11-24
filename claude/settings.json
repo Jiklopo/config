@@ -1,0 +1,135 @@
+{
+  "includeGitInstructions": false,
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "WebSearch",
+      "WebFetch",
+      "Bash(git:*)",
+      "Bash(docker compose:*)",
+      "Bash(harness-gitlab *)",
+      "Bash(grep:*)",
+      "Bash(egrep:*)",
+      "Bash(fgrep:*)",
+      "Bash(rg:*)",
+      "Bash(wc:*)",
+      "Bash(nl:*)",
+      "Bash(find:*)",
+      "Bash(jq:*)",
+      "Bash(plannotator:*)"
+    ],
+    "deny": [
+      "Bash(docker system prune:*)",
+
+      "Bash(glab repo delete:*)",
+      "Bash(glab repo prune:*)",
+      "Bash(glab mr delete:*)",
+      "Bash(glab issue delete:*)",
+      "Bash(glab release delete:*)",
+      "Bash(glab label delete:*)",
+      "Bash(glab variable delete:*)",
+      "Bash(glab deploy-key delete:*)",
+      "Bash(glab ssh-key delete:*)",
+      "Bash(glab gpg-key delete:*)",
+      "Bash(glab schedule delete:*)",
+      "Bash(glab ci delete:*)",
+      "Bash(glab runner delete:*)",
+      "Bash(glab token revoke:*)",
+      "Bash(glab container-registry tag delete:*)",
+      "Bash(glab container-registry repository delete:*)",
+      "Bash(glab securefile remove:*)",
+      "Bash(glab packages delete:*)",
+      "Bash(glab milestone delete:*)",
+      "Bash(glab auth status --show-token:*)",
+      "Bash(glab auth status -a --show-token:*)",
+      "Bash(glab auth status --all --show-token:*)"
+    ],
+    "ask": [
+      "Bash(git push --force)",
+      "Bash(git push -f)",
+      "Bash(git reset --hard:*)",
+      "Bash(git clean -f:*)",
+      "Bash(git branch -D:*)",
+      "Bash(git checkout -- .)",
+      "Bash(git checkout .)",
+      "Bash(git restore .)",
+      "Bash(git restore --staged .)",
+      "Bash(git push --delete:*)",
+      "Bash(git push origin --delete:*)",
+      "Bash(git filter-branch:*)",
+      "Bash(git filter-repo:*)",
+      "Bash(git reflog expire:*)",
+      "Bash(git gc --prune=now:*)",
+      "Bash(git stash drop:*)",
+      "Bash(git stash clear:*)",
+      "Bash(docker rm -f:*)",
+      "Bash(docker kill:*)",
+      "Bash(docker rmi -f:*)",
+      "Bash(docker volume rm:*)",
+      "Bash(docker volume prune:*)",
+      "Bash(docker network rm:*)",
+      "Bash(glab variable get:*)",
+      "Bash(glab variable export:*)"
+    ],
+    "defaultMode": "default"
+  },
+  "model": "opus",
+  "skillOverrides": {
+    "artifact-design": "off",
+    "artifact-diagramming": "off",
+    "artifact-capabilities": "off",
+    "dataviz": "user-invocable-only",
+    "keybindings-help": "user-invocable-only",
+    "code-review": "user-invocable-only",
+    "simplify": "user-invocable-only",
+    "fewer-permission-prompts": "user-invocable-only",
+    "loop": "user-invocable-only",
+    "schedule": "user-invocable-only",
+    "workflow-authoring": "user-invocable-only",
+    "claude-in-chrome": "user-invocable-only",
+    "run": "user-invocable-only",
+    "init": "user-invocable-only",
+    "security-review": "user-invocable-only",
+    "anthropic-skills:built-in-browser": "user-invocable-only",
+    "anthropic-skills:chrome-browser": "user-invocable-only",
+    "anthropic-skills:computer-use": "user-invocable-only",
+    "anthropic-skills:deep-research": "user-invocable-only",
+    "anthropic-skills:docs": "user-invocable-only",
+    "anthropic-skills:docx": "user-invocable-only",
+    "anthropic-skills:import-memory": "user-invocable-only",
+    "anthropic-skills:morning": "user-invocable-only",
+    "anthropic-skills:pdf": "user-invocable-only",
+    "anthropic-skills:pptx": "user-invocable-only",
+    "anthropic-skills:skill-creator": "user-invocable-only",
+    "anthropic-skills:xlsx": "user-invocable-only",
+    "plannotator-compound": "user-invocable-only",
+    "plannotator-last": "user-invocable-only",
+    "plannotator-review": "user-invocable-only",
+    "plannotator-setup-goal": "user-invocable-only",
+    "plannotator-visual-explainer": "user-invocable-only"
+  },
+  "enableArtifact": false,
+  "feedbackDrafts": "off",
+  "modelSettings": {
+    "claude-opus-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5": {
+      "effortLevel": "high"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-fable-5-1": {
+      "effortLevel": "medium"
+    }
+  },
+  "autoMemoryEnabled": false,
+  "skipWorkflowUsageWarning": true,
+  "theme": "auto",
+  "skipAutoPermissionPrompt": true
+}
