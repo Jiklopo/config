@@ -33,8 +33,7 @@
   "restore_on_startup": "launchpad",
   "cli_default_open_behavior": "existing_window",
   "project_panel": {
-    "entry_spacing": "standard",
-    "dock": "left"
+    "entry_spacing": "standard"
   },
   "outline_panel": {
     "dock": "left"
