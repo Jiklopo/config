@@ -1,7 +1,12 @@
 {
+  "env": {
+    "TMPDIR": "/tmp/claude-1000"
+  },
   "includeGitInstructions": false,
   "permissions": {
     "allow": [
+      "Read(//tmp/claude-1000/**)",
+      "Edit(//tmp/claude-1000/**)",
       "mcp__context7__resolve-library-id",
       "mcp__context7__query-docs",
       "WebSearch",
@@ -121,6 +126,17 @@
           }
         ]
       }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/jiklopo/.claude/hooks/herdr-resume.sh",
+            "timeout": 5
+          }
+        ]
+      }
     ]
   },
   "enableArtifact": false,
@@ -145,5 +161,7 @@
   "autoMemoryEnabled": false,
   "skipWorkflowUsageWarning": true,
   "theme": "auto",
+  "idleCompaction": false,
+  "switchModelsOnFlag": false,
   "skipAutoPermissionPrompt": true
 }
